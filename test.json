@@ -1,0 +1,604 @@
+{
+    "subjects":[
+        {
+            "name":"ReadingⅠ",
+            "offerings":[
+                {
+                    "department": "11",
+                    "grade": "01"
+                },
+                {
+                    "department": "12",
+                    "grade": "01"
+                },
+                {
+                    "department": "13",
+                    "grade": "01"
+                },
+                {
+                    "department": "14",
+                    "grade": "01"
+                },
+                {
+                    "department": "15",
+                    "grade": "01"
+                }
+            ]
+        },
+        {
+            "name":"ReadingⅡ",
+            "offerings":[
+                {
+                    "department": "11",
+                    "grade": "01"
+                },
+                {
+                    "department": "12",
+                    "grade": "01"
+                },
+                {
+                    "department": "13",
+                    "grade": "01"
+                },
+                {
+                    "department": "14",
+                    "grade": "01"
+                },
+                {
+                    "department": "15",
+                    "grade": "01"
+                }
+            ]
+        },
+        {
+            "name":"Grammar&WritingⅠ",
+            "offerings":[
+                {
+                    "department": "11",
+                    "grade": "01"
+                },
+                {
+                    "department": "12",
+                    "grade": "01"
+                },
+                {
+                    "department": "13",
+                    "grade": "01"
+                },
+                {
+                    "department": "14",
+                    "grade": "01"
+                },
+                {
+                    "department": "15",
+                    "grade": "01"
+                }
+            ]
+        },
+        {
+            "name":"Grammar&WritingⅡ",
+            "offerings":[
+                {
+                    "department": "11",
+                    "grade": "01"
+                },
+                {
+                    "department": "12",
+                    "grade": "01"
+                },
+                {
+                    "department": "13",
+                    "grade": "01"
+                },
+                {
+                    "department": "14",
+                    "grade": "01"
+                },
+                {
+                    "department": "15",
+                    "grade": "01"
+                }
+            ]
+        },
+        {
+            "name":"Listening",
+            "offerings":[
+                {
+                    "department": "11",
+                    "grade": "01"
+                },
+                {
+                    "department": "12",
+                    "grade": "01"
+                },
+                {
+                    "department": "13",
+                    "grade": "01"
+                },
+                {
+                    "department": "14",
+                    "grade": "01"
+                },
+                {
+                    "department": "15",
+                    "grade": "01"
+                }
+            ]
+        },
+        {
+            "name":"Oral CommunicationⅠ",
+            "offerings":[
+                {
+                    "department": "11",
+                    "grade": "01"
+                },
+                {
+                    "department": "12",
+                    "grade": "01"
+                },
+                {
+                    "department": "13",
+                    "grade": "01"
+                },
+                {
+                    "department": "14",
+                    "grade": "01"
+                },
+                {
+                    "department": "15",
+                    "grade": "01"
+                }
+            ]
+        },
+        {
+            "name":"国語総合Ⅰ",
+            "offerings":[
+                {
+                    "department": "11",
+                    "grade": "01"
+                },
+                {
+                    "department": "12",
+                    "grade": "01"
+                },
+                {
+                    "department": "13",
+                    "grade": "01"
+                },
+                {
+                    "department": "14",
+                    "grade": "01"
+                },
+                {
+                    "department": "15",
+                    "grade": "01"
+                }
+            ]
+        },
+        {
+            "name":"国語総合Ⅱ",
+            "offerings":[
+                {
+                    "department": "11",
+                    "grade": "01"
+                },
+                {
+                    "department": "12",
+                    "grade": "01"
+                },
+                {
+                    "department": "13",
+                    "grade": "01"
+                },
+                {
+                    "department": "14",
+                    "grade": "01"
+                },
+                {
+                    "department": "15",
+                    "grade": "01"
+                }
+            ]
+        },
+        {
+            "name":"文章表現法Ⅰ",
+            "offerings":[
+                {
+                    "department": "11",
+                    "grade": "01"
+                },
+                {
+                    "department": "12",
+                    "grade": "01"
+                },
+                {
+                    "department": "13",
+                    "grade": "01"
+                },
+                {
+                    "department": "14",
+                    "grade": "01"
+                },
+                {
+                    "department": "15",
+                    "grade": "01"
+                }
+            ]
+        },
+        {
+            "name":"対話としての哲学・倫理入門",
+            "offerings":[
+                {
+                    "department": "11",
+                    "grade": "01"
+                },
+                {
+                    "department": "12",
+                    "grade": "01"
+                },
+                {
+                    "department": "13",
+                    "grade": "01"
+                },
+                {
+                    "department": "14",
+                    "grade": "01"
+                },
+                {
+                    "department": "15",
+                    "grade": "01"
+                }
+            ]
+        },
+        {
+            "name":"現代社会論",
+            "offerings":[
+                {
+                    "department": "11",
+                    "grade": "01"
+                },
+                {
+                    "department": "12",
+                    "grade": "01"
+                },
+                {
+                    "department": "13",
+                    "grade": "01"
+                },
+                {
+                    "department": "14",
+                    "grade": "01"
+                },
+                {
+                    "department": "15",
+                    "grade": "01"
+                }
+            ]
+        },
+        {
+            "name":"健康と福祉",
+            "offerings":[
+                {
+                    "department": "11",
+                    "grade": "01"
+                },
+                {
+                    "department": "12",
+                    "grade": "01"
+                },
+                {
+                    "department": "13",
+                    "grade": "01"
+                },
+                {
+                    "department": "14",
+                    "grade": "01"
+                },
+                {
+                    "department": "15",
+                    "grade": "01"
+                }
+            ]
+        },
+        {
+            "name":"体育Ⅰ",
+            "offerings":[
+                {
+                    "department": "11",
+                    "grade": "01"
+                },
+                {
+                    "department": "12",
+                    "grade": "01"
+                },
+                {
+                    "department": "13",
+                    "grade": "01"
+                },
+                {
+                    "department": "14",
+                    "grade": "01"
+                },
+                {
+                    "department": "15",
+                    "grade": "01"
+                }
+            ]
+        },
+        {
+            "name":"芸術",
+            "offerings":[
+                {
+                    "department": "11",
+                    "grade": "01"
+                },
+                {
+                    "department": "12",
+                    "grade": "01"
+                },
+                {
+                    "department": "13",
+                    "grade": "01"
+                },
+                {
+                    "department": "14",
+                    "grade": "01"
+                },
+                {
+                    "department": "15",
+                    "grade": "01"
+                }
+            ]
+        },
+        {
+            "name":"基礎数学Ⅰ",
+            "offerings":[
+                {
+                    "department": "11",
+                    "grade": "01"
+                },
+                {
+                    "department": "12",
+                    "grade": "01"
+                },
+                {
+                    "department": "13",
+                    "grade": "01"
+                },
+                {
+                    "department": "14",
+                    "grade": "01"
+                },
+                {
+                    "department": "15",
+                    "grade": "01"
+                }
+            ]
+        },
+        {
+            "name":"基礎数学Ⅱ",
+            "offerings":[
+                {
+                    "department": "11",
+                    "grade": "01"
+                },
+                {
+                    "department": "12",
+                    "grade": "01"
+                },
+                {
+                    "department": "13",
+                    "grade": "01"
+                },
+                {
+                    "department": "14",
+                    "grade": "01"
+                },
+                {
+                    "department": "15",
+                    "grade": "01"
+                }
+            ]
+        },
+        {
+            "name":"基礎数学Ⅰ演習",
+            "offerings":[
+                {
+                    "department": "11",
+                    "grade": "01"
+                },
+                {
+                    "department": "12",
+                    "grade": "01"
+                },
+                {
+                    "department": "13",
+                    "grade": "01"
+                },
+                {
+                    "department": "14",
+                    "grade": "01"
+                },
+                {
+                    "department": "15",
+                    "grade": "01"
+                }
+            ]
+        },
+        {
+            "name":"基礎数学Ⅱ演習",
+            "offerings":[
+                {
+                    "department": "11",
+                    "grade": "01"
+                },
+                {
+                    "department": "12",
+                    "grade": "01"
+                },
+                {
+                    "department": "13",
+                    "grade": "01"
+                },
+                {
+                    "department": "14",
+                    "grade": "01"
+                },
+                {
+                    "department": "15",
+                    "grade": "01"
+                }
+            ]
+        },
+        {
+            "name":"物理Ⅰ",
+            "offerings":[
+                {
+                    "department": "11",
+                    "grade": "01"
+                },
+                {
+                    "department": "12",
+                    "grade": "01"
+                },
+                {
+                    "department": "13",
+                    "grade": "01"
+                },
+                {
+                    "department": "14",
+                    "grade": "01"
+                },
+                {
+                    "department": "15",
+                    "grade": "01"
+                }
+            ]
+        },
+        {
+            "name":"物理Ⅱ",
+            "offerings":[
+                {
+                    "department": "11",
+                    "grade": "01"
+                },
+                {
+                    "department": "12",
+                    "grade": "01"
+                },
+                {
+                    "department": "13",
+                    "grade": "01"
+                },
+                {
+                    "department": "14",
+                    "grade": "01"
+                },
+                {
+                    "department": "15",
+                    "grade": "01"
+                }
+            ]
+        },
+        {
+            "name":"化学Ⅰ",
+            "offerings":[
+                {
+                    "department": "11",
+                    "grade": "01"
+                },
+                {
+                    "department": "12",
+                    "grade": "01"
+                },
+                {
+                    "department": "13",
+                    "grade": "01"
+                },
+                {
+                    "department": "14",
+                    "grade": "01"
+                },
+                {
+                    "department": "15",
+                    "grade": "01"
+                }
+            ]
+        },
+        {
+            "name":"化学Ⅱ",
+            "offerings":[
+                {
+                    "department": "11",
+                    "grade": "01"
+                },
+                {
+                    "department": "12",
+                    "grade": "01"
+                },
+                {
+                    "department": "13",
+                    "grade": "01"
+                },
+                {
+                    "department": "14",
+                    "grade": "01"
+                },
+                {
+                    "department": "15",
+                    "grade": "01"
+                }
+            ]
+        },
+        {
+            "name":"ものづくり基礎工学",
+            "offerings":[
+                {
+                    "department": "11",
+                    "grade": "01"
+                },
+                {
+                    "department": "12",
+                    "grade": "01"
+                },
+                {
+                    "department": "13",
+                    "grade": "01"
+                },
+                {
+                    "department": "14",
+                    "grade": "01"
+                },
+                {
+                    "department": "15",
+                    "grade": "01"
+                }
+            ]
+        },
+        {
+            "name":"情報基礎",
+            "offerings":[
+                {
+                    "department": "11",
+                    "grade": "01"
+                },
+                {
+                    "department": "12",
+                    "grade": "01"
+                },
+                {
+                    "department": "13",
+                    "grade": "01"
+                },
+                {
+                    "department": "14",
+                    "grade": "01"
+                },
+                {
+                    "department": "15",
+                    "grade": "01"
+                }
+            ]
+        }
+    ]
+}

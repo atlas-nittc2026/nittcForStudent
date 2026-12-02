@@ -54,6 +54,19 @@ input[type="submit"] {
   border-radius: 10px;
 }
 
+.array{
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.array th, .array td {
+  border: none;
+  border-bottom: 1px solid #64a5d0;
+  padding: 8px;
+  text-align: left;
+}
+
 /* PC向け (Flexboxで横並び) */
 @media (min-width: 601px) {
   nav ul {
