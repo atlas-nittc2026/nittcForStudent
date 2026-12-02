@@ -61,7 +61,6 @@ input[type="submit"] {
 }
 
 .array th, .array td {
-  border: none;
   border-bottom: 1px solid #64a5d0;
   padding: 8px;
   text-align: left;
