@@ -2,603 +2,2292 @@
     "subjects":[
         {
             "name":"ReadingⅠ",
+            "category": "一般",
             "offerings":[
                 {
-                    "department": "11",
+                    "department": "M",
                     "grade": "01"
                 },
                 {
-                    "department": "12",
+                    "department": "E",
                     "grade": "01"
                 },
                 {
-                    "department": "13",
+                    "department": "D",
                     "grade": "01"
                 },
                 {
-                    "department": "14",
+                    "department": "J",
                     "grade": "01"
                 },
                 {
-                    "department": "15",
+                    "department": "C",
                     "grade": "01"
                 }
             ]
         },
         {
             "name":"ReadingⅡ",
+            "category": "一般",
             "offerings":[
                 {
-                    "department": "11",
+                    "department": "M",
                     "grade": "01"
                 },
                 {
-                    "department": "12",
+                    "department": "E",
                     "grade": "01"
                 },
                 {
-                    "department": "13",
+                    "department": "D",
                     "grade": "01"
                 },
                 {
-                    "department": "14",
+                    "department": "J",
                     "grade": "01"
                 },
                 {
-                    "department": "15",
+                    "department": "C",
                     "grade": "01"
                 }
             ]
         },
         {
             "name":"Grammar&WritingⅠ",
+            "category": "一般",
             "offerings":[
                 {
-                    "department": "11",
+                    "department": "M",
                     "grade": "01"
                 },
                 {
-                    "department": "12",
+                    "department": "E",
                     "grade": "01"
                 },
                 {
-                    "department": "13",
+                    "department": "D",
                     "grade": "01"
                 },
                 {
-                    "department": "14",
+                    "department": "J",
                     "grade": "01"
                 },
                 {
-                    "department": "15",
+                    "department": "C",
                     "grade": "01"
                 }
             ]
         },
         {
             "name":"Grammar&WritingⅡ",
+            "category": "一般",
             "offerings":[
                 {
-                    "department": "11",
+                    "department": "M",
                     "grade": "01"
                 },
                 {
-                    "department": "12",
+                    "department": "E",
                     "grade": "01"
                 },
                 {
-                    "department": "13",
+                    "department": "D",
                     "grade": "01"
                 },
                 {
-                    "department": "14",
+                    "department": "J",
                     "grade": "01"
                 },
                 {
-                    "department": "15",
+                    "department": "C",
                     "grade": "01"
                 }
             ]
         },
         {
             "name":"Listening",
+            "category": "一般",
             "offerings":[
                 {
-                    "department": "11",
+                    "department": "M",
                     "grade": "01"
                 },
                 {
-                    "department": "12",
+                    "department": "E",
                     "grade": "01"
                 },
                 {
-                    "department": "13",
+                    "department": "D",
                     "grade": "01"
                 },
                 {
-                    "department": "14",
+                    "department": "J",
                     "grade": "01"
                 },
                 {
-                    "department": "15",
+                    "department": "C",
                     "grade": "01"
                 }
             ]
         },
         {
             "name":"Oral CommunicationⅠ",
+            "category": "一般",
             "offerings":[
                 {
-                    "department": "11",
+                    "department": "M",
                     "grade": "01"
                 },
                 {
-                    "department": "12",
+                    "department": "E",
                     "grade": "01"
                 },
                 {
-                    "department": "13",
+                    "department": "D",
                     "grade": "01"
                 },
                 {
-                    "department": "14",
+                    "department": "J",
                     "grade": "01"
                 },
                 {
-                    "department": "15",
+                    "department": "C",
                     "grade": "01"
                 }
             ]
         },
         {
             "name":"国語総合Ⅰ",
+            "category": "一般",
             "offerings":[
                 {
-                    "department": "11",
+                    "department": "M",
                     "grade": "01"
                 },
                 {
-                    "department": "12",
+                    "department": "E",
                     "grade": "01"
                 },
                 {
-                    "department": "13",
+                    "department": "D",
                     "grade": "01"
                 },
                 {
-                    "department": "14",
+                    "department": "J",
                     "grade": "01"
                 },
                 {
-                    "department": "15",
+                    "department": "C",
                     "grade": "01"
                 }
             ]
         },
         {
             "name":"国語総合Ⅱ",
+            "category": "一般",
             "offerings":[
                 {
-                    "department": "11",
+                    "department": "M",
                     "grade": "01"
                 },
                 {
-                    "department": "12",
+                    "department": "E",
                     "grade": "01"
                 },
                 {
-                    "department": "13",
+                    "department": "D",
                     "grade": "01"
                 },
                 {
-                    "department": "14",
+                    "department": "J",
                     "grade": "01"
                 },
                 {
-                    "department": "15",
+                    "department": "C",
                     "grade": "01"
                 }
             ]
         },
         {
             "name":"文章表現法Ⅰ",
+            "category": "一般",
             "offerings":[
                 {
-                    "department": "11",
+                    "department": "M",
                     "grade": "01"
                 },
                 {
-                    "department": "12",
+                    "department": "E",
                     "grade": "01"
                 },
                 {
-                    "department": "13",
+                    "department": "D",
                     "grade": "01"
                 },
                 {
-                    "department": "14",
+                    "department": "J",
                     "grade": "01"
                 },
                 {
-                    "department": "15",
+                    "department": "C",
                     "grade": "01"
                 }
             ]
         },
         {
             "name":"対話としての哲学・倫理入門",
+            "category": "一般",
             "offerings":[
                 {
-                    "department": "11",
+                    "department": "M",
                     "grade": "01"
                 },
                 {
-                    "department": "12",
+                    "department": "E",
                     "grade": "01"
                 },
                 {
-                    "department": "13",
+                    "department": "D",
                     "grade": "01"
                 },
                 {
-                    "department": "14",
+                    "department": "J",
                     "grade": "01"
                 },
                 {
-                    "department": "15",
+                    "department": "C",
                     "grade": "01"
                 }
             ]
         },
         {
             "name":"現代社会論",
+            "category": "一般",
             "offerings":[
                 {
-                    "department": "11",
+                    "department": "M",
                     "grade": "01"
                 },
                 {
-                    "department": "12",
+                    "department": "E",
                     "grade": "01"
                 },
                 {
-                    "department": "13",
+                    "department": "D",
                     "grade": "01"
                 },
                 {
-                    "department": "14",
+                    "department": "J",
                     "grade": "01"
                 },
                 {
-                    "department": "15",
+                    "department": "C",
                     "grade": "01"
                 }
             ]
         },
         {
             "name":"健康と福祉",
+            "category": "一般",
             "offerings":[
                 {
-                    "department": "11",
+                    "department": "M",
                     "grade": "01"
                 },
                 {
-                    "department": "12",
+                    "department": "E",
                     "grade": "01"
                 },
                 {
-                    "department": "13",
+                    "department": "D",
                     "grade": "01"
                 },
                 {
-                    "department": "14",
+                    "department": "J",
                     "grade": "01"
                 },
                 {
-                    "department": "15",
+                    "department": "C",
                     "grade": "01"
                 }
             ]
         },
         {
             "name":"体育Ⅰ",
+            "category": "一般",
             "offerings":[
                 {
-                    "department": "11",
+                    "department": "M",
                     "grade": "01"
                 },
                 {
-                    "department": "12",
+                    "department": "E",
                     "grade": "01"
                 },
                 {
-                    "department": "13",
+                    "department": "D",
                     "grade": "01"
                 },
                 {
-                    "department": "14",
+                    "department": "J",
                     "grade": "01"
                 },
                 {
-                    "department": "15",
+                    "department": "C",
                     "grade": "01"
                 }
             ]
         },
         {
             "name":"芸術",
+            "category": "一般",
             "offerings":[
                 {
-                    "department": "11",
+                    "department": "M",
                     "grade": "01"
                 },
                 {
-                    "department": "12",
+                    "department": "E",
                     "grade": "01"
                 },
                 {
-                    "department": "13",
+                    "department": "D",
                     "grade": "01"
                 },
                 {
-                    "department": "14",
+                    "department": "J",
                     "grade": "01"
                 },
                 {
-                    "department": "15",
+                    "department": "C",
                     "grade": "01"
                 }
             ]
         },
         {
             "name":"基礎数学Ⅰ",
+            "category": "一般",
             "offerings":[
                 {
-                    "department": "11",
+                    "department": "M",
                     "grade": "01"
                 },
                 {
-                    "department": "12",
+                    "department": "E",
                     "grade": "01"
                 },
                 {
-                    "department": "13",
+                    "department": "D",
                     "grade": "01"
                 },
                 {
-                    "department": "14",
+                    "department": "J",
                     "grade": "01"
                 },
                 {
-                    "department": "15",
+                    "department": "C",
                     "grade": "01"
                 }
             ]
         },
         {
             "name":"基礎数学Ⅱ",
+            "category": "一般",
             "offerings":[
                 {
-                    "department": "11",
+                    "department": "M",
                     "grade": "01"
                 },
                 {
-                    "department": "12",
+                    "department": "E",
                     "grade": "01"
                 },
                 {
-                    "department": "13",
+                    "department": "D",
                     "grade": "01"
                 },
                 {
-                    "department": "14",
+                    "department": "J",
                     "grade": "01"
                 },
                 {
-                    "department": "15",
+                    "department": "C",
                     "grade": "01"
                 }
             ]
         },
         {
             "name":"基礎数学Ⅰ演習",
+            "category": "一般",
             "offerings":[
                 {
-                    "department": "11",
+                    "department": "M",
                     "grade": "01"
                 },
                 {
-                    "department": "12",
+                    "department": "E",
                     "grade": "01"
                 },
                 {
-                    "department": "13",
+                    "department": "D",
                     "grade": "01"
                 },
                 {
-                    "department": "14",
+                    "department": "J",
                     "grade": "01"
                 },
                 {
-                    "department": "15",
+                    "department": "C",
                     "grade": "01"
                 }
             ]
         },
         {
             "name":"基礎数学Ⅱ演習",
+            "category": "一般",
             "offerings":[
                 {
-                    "department": "11",
+                    "department": "M",
                     "grade": "01"
                 },
                 {
-                    "department": "12",
+                    "department": "E",
                     "grade": "01"
                 },
                 {
-                    "department": "13",
+                    "department": "D",
                     "grade": "01"
                 },
                 {
-                    "department": "14",
+                    "department": "J",
                     "grade": "01"
                 },
                 {
-                    "department": "15",
+                    "department": "C",
                     "grade": "01"
                 }
             ]
         },
         {
             "name":"物理Ⅰ",
+            "category": "一般",
             "offerings":[
                 {
-                    "department": "11",
+                    "department": "M",
                     "grade": "01"
                 },
                 {
-                    "department": "12",
+                    "department": "E",
                     "grade": "01"
                 },
                 {
-                    "department": "13",
+                    "department": "D",
                     "grade": "01"
                 },
                 {
-                    "department": "14",
+                    "department": "J",
                     "grade": "01"
                 },
                 {
-                    "department": "15",
+                    "department": "C",
                     "grade": "01"
                 }
             ]
         },
         {
             "name":"物理Ⅱ",
+            "category": "一般",
             "offerings":[
                 {
-                    "department": "11",
+                    "department": "M",
                     "grade": "01"
                 },
                 {
-                    "department": "12",
+                    "department": "E",
                     "grade": "01"
                 },
                 {
-                    "department": "13",
+                    "department": "D",
                     "grade": "01"
                 },
                 {
-                    "department": "14",
+                    "department": "J",
                     "grade": "01"
                 },
                 {
-                    "department": "15",
+                    "department": "C",
                     "grade": "01"
                 }
             ]
         },
         {
             "name":"化学Ⅰ",
+            "category": "一般",
             "offerings":[
                 {
-                    "department": "11",
+                    "department": "M",
                     "grade": "01"
                 },
                 {
-                    "department": "12",
+                    "department": "E",
                     "grade": "01"
                 },
                 {
-                    "department": "13",
+                    "department": "D",
                     "grade": "01"
                 },
                 {
-                    "department": "14",
+                    "department": "J",
                     "grade": "01"
                 },
                 {
-                    "department": "15",
+                    "department": "C",
                     "grade": "01"
                 }
             ]
         },
         {
             "name":"化学Ⅱ",
+            "category": "一般",
             "offerings":[
                 {
-                    "department": "11",
+                    "department": "M",
                     "grade": "01"
                 },
                 {
-                    "department": "12",
+                    "department": "E",
                     "grade": "01"
                 },
                 {
-                    "department": "13",
+                    "department": "D",
                     "grade": "01"
                 },
                 {
-                    "department": "14",
+                    "department": "J",
                     "grade": "01"
                 },
                 {
-                    "department": "15",
+                    "department": "C",
                     "grade": "01"
                 }
             ]
         },
         {
             "name":"ものづくり基礎工学",
+            "category": "一般",
             "offerings":[
                 {
-                    "department": "11",
+                    "department": "M",
                     "grade": "01"
                 },
                 {
-                    "department": "12",
+                    "department": "E",
                     "grade": "01"
                 },
                 {
-                    "department": "13",
+                    "department": "D",
                     "grade": "01"
                 },
                 {
-                    "department": "14",
+                    "department": "J",
                     "grade": "01"
                 },
                 {
-                    "department": "15",
+                    "department": "C",
                     "grade": "01"
                 }
             ]
         },
         {
             "name":"情報基礎",
+            "category": "一般",
             "offerings":[
                 {
-                    "department": "11",
+                    "department": "M",
                     "grade": "01"
                 },
                 {
-                    "department": "12",
+                    "department": "E",
                     "grade": "01"
                 },
                 {
-                    "department": "13",
+                    "department": "D",
                     "grade": "01"
                 },
                 {
-                    "department": "14",
+                    "department": "J",
                     "grade": "01"
                 },
                 {
-                    "department": "15",
+                    "department": "C",
                     "grade": "01"
                 }
             ]
+        },
+        {
+            "name":"ReadingⅢ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "02"
+                },
+                {
+                    "department": "E",
+                    "grade": "02"
+                },
+                {
+                    "department": "D",
+                    "grade": "02"
+                },
+                {
+                    "department": "J",
+                    "grade": "02"
+                },
+                {
+                    "department": "C",
+                    "grade": "02"
+                }
+            ]
+        },
+        {
+            "name":"ReadingⅣ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "02"
+                },
+                {
+                    "department": "E",
+                    "grade": "02"
+                },
+                {
+                    "department": "D",
+                    "grade": "02"
+                },
+                {
+                    "department": "J",
+                    "grade": "02"
+                },
+                {
+                    "department": "C",
+                    "grade": "02"
+                }
+            ]
+        },
+        {
+            "name":"Grammar&WritingⅢ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "02"
+                },
+                {
+                    "department": "E",
+                    "grade": "02"
+                },
+                {
+                    "department": "D",
+                    "grade": "02"
+                },
+                {
+                    "department": "J",
+                    "grade": "02"
+                },
+                {
+                    "department": "C",
+                    "grade": "02"
+                }
+            ]
+        },
+        {
+            "name":"Grammar&WritingⅣ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "02"
+                },
+                {
+                    "department": "E",
+                    "grade": "02"
+                },
+                {
+                    "department": "D",
+                    "grade": "02"
+                },
+                {
+                    "department": "J",
+                    "grade": "02"
+                },
+                {
+                    "department": "C",
+                    "grade": "02"
+                }
+            ]
+        },
+        {
+            "name":"Oral CommunicationⅡ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "02"
+                },
+                {
+                    "department": "E",
+                    "grade": "02"
+                },
+                {
+                    "department": "D",
+                    "grade": "02"
+                },
+                {
+                    "department": "J",
+                    "grade": "02"
+                },
+                {
+                    "department": "C",
+                    "grade": "02"
+                }
+            ]
+        },
+        {
+            "name":"Science EnglishⅠ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "02"
+                },
+                {
+                    "department": "E",
+                    "grade": "02"
+                },
+                {
+                    "department": "D",
+                    "grade": "02"
+                },
+                {
+                    "department": "J",
+                    "grade": "02"
+                },
+                {
+                    "department": "C",
+                    "grade": "02"
+                }
+            ]
+        },
+        {
+            "name":"国語総合Ⅲ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "02"
+                },
+                {
+                    "department": "E",
+                    "grade": "02"
+                },
+                {
+                    "department": "D",
+                    "grade": "02"
+                },
+                {
+                    "department": "J",
+                    "grade": "02"
+                },
+                {
+                    "department": "C",
+                    "grade": "02"
+                }
+            ]
+        },
+        {
+            "name":"国語総合Ⅳ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "02"
+                },
+                {
+                    "department": "E",
+                    "grade": "02"
+                },
+                {
+                    "department": "D",
+                    "grade": "02"
+                },
+                {
+                    "department": "J",
+                    "grade": "02"
+                },
+                {
+                    "department": "C",
+                    "grade": "02"
+                }
+            ]
+        },
+        {
+            "name":"社会と文化からみる歴史Ⅰ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "02"
+                },
+                {
+                    "department": "E",
+                    "grade": "02"
+                },
+                {
+                    "department": "D",
+                    "grade": "02"
+                },
+                {
+                    "department": "J",
+                    "grade": "02"
+                },
+                {
+                    "department": "C",
+                    "grade": "02"
+                }
+            ]
+        },
+        {
+            "name":"社会と文化からみる歴史Ⅱ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "02"
+                },
+                {
+                    "department": "E",
+                    "grade": "02"
+                },
+                {
+                    "department": "D",
+                    "grade": "02"
+                },
+                {
+                    "department": "J",
+                    "grade": "02"
+                },
+                {
+                    "department": "C",
+                    "grade": "02"
+                }
+            ]
+        },
+        {
+            "name":"体育Ⅱ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "02"
+                },
+                {
+                    "department": "E",
+                    "grade": "02"
+                },
+                {
+                    "department": "D",
+                    "grade": "02"
+                },
+                {
+                    "department": "J",
+                    "grade": "02"
+                },
+                {
+                    "department": "C",
+                    "grade": "02"
+                }
+            ]
+        },
+        {
+            "name":"線形代数Ⅰ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "02"
+                },
+                {
+                    "department": "E",
+                    "grade": "02"
+                },
+                {
+                    "department": "D",
+                    "grade": "02"
+                },
+                {
+                    "department": "J",
+                    "grade": "02"
+                },
+                {
+                    "department": "C",
+                    "grade": "02"
+                }
+            ]
+        },
+        {
+            "name":"線形代数Ⅱ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "02"
+                },
+                {
+                    "department": "E",
+                    "grade": "02"
+                },
+                {
+                    "department": "D",
+                    "grade": "02"
+                },
+                {
+                    "department": "J",
+                    "grade": "02"
+                },
+                {
+                    "department": "C",
+                    "grade": "02"
+                }
+            ]
+        },
+        {
+            "name":"微分積分Ⅰ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "02"
+                },
+                {
+                    "department": "E",
+                    "grade": "02"
+                },
+                {
+                    "department": "D",
+                    "grade": "02"
+                },
+                {
+                    "department": "J",
+                    "grade": "02"
+                },
+                {
+                    "department": "C",
+                    "grade": "02"
+                }
+            ]
+        },
+        {
+            "name":"微分積分Ⅱ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "02"
+                },
+                {
+                    "department": "E",
+                    "grade": "02"
+                },
+                {
+                    "department": "D",
+                    "grade": "02"
+                },
+                {
+                    "department": "J",
+                    "grade": "02"
+                },
+                {
+                    "department": "C",
+                    "grade": "02"
+                }
+            ]
+        },
+        {
+            "name":"物理Ⅲ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "02"
+                },
+                {
+                    "department": "E",
+                    "grade": "02"
+                },
+                {
+                    "department": "D",
+                    "grade": "02"
+                },
+                {
+                    "department": "J",
+                    "grade": "02"
+                },
+                {
+                    "department": "C",
+                    "grade": "02"
+                }
+            ]
+        },
+        {
+            "name":"物理Ⅳ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "02"
+                },
+                {
+                    "department": "E",
+                    "grade": "02"
+                },
+                {
+                    "department": "D",
+                    "grade": "02"
+                },
+                {
+                    "department": "J",
+                    "grade": "02"
+                },
+                {
+                    "department": "C",
+                    "grade": "02"
+                }
+            ]
+        },
+        {
+            "name":"化学Ⅲ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "02"
+                },
+                {
+                    "department": "E",
+                    "grade": "02"
+                },
+                {
+                    "department": "D",
+                    "grade": "02"
+                },
+                {
+                    "department": "J",
+                    "grade": "02"
+                },
+                {
+                    "department": "C",
+                    "grade": "02"
+                }
+            ]
+        },
+        {
+            "name":"化学Ⅳ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "02"
+                },
+                {
+                    "department": "E",
+                    "grade": "02"
+                },
+                {
+                    "department": "D",
+                    "grade": "02"
+                },
+                {
+                    "department": "J",
+                    "grade": "02"
+                },
+                {
+                    "department": "C",
+                    "grade": "02"
+                }
+            ]
+        },
+        {
+            "name":"ReadingⅤ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "03"
+                },
+                {
+                    "department": "E",
+                    "grade": "03"
+                },
+                {
+                    "department": "D",
+                    "grade": "03"
+                },
+                {
+                    "department": "J",
+                    "grade": "03"
+                },
+                {
+                    "department": "C",
+                    "grade": "03"
+                }
+            ]
+        },
+        {
+            "name":"ReadingⅥ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "03"
+                },
+                {
+                    "department": "E",
+                    "grade": "03"
+                },
+                {
+                    "department": "D",
+                    "grade": "03"
+                },
+                {
+                    "department": "J",
+                    "grade": "03"
+                },
+                {
+                    "department": "C",
+                    "grade": "03"
+                }
+            ]
+        },
+        {
+            "name":"Grammar&WritingⅤ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "03"
+                },
+                {
+                    "department": "E",
+                    "grade": "03"
+                },
+                {
+                    "department": "D",
+                    "grade": "03"
+                },
+                {
+                    "department": "J",
+                    "grade": "03"
+                },
+                {
+                    "department": "C",
+                    "grade": "03"
+                }
+            ]
+        },
+        {
+            "name":"Science EnglishⅡ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "03"
+                },
+                {
+                    "department": "E",
+                    "grade": "03"
+                },
+                {
+                    "department": "D",
+                    "grade": "03"
+                },
+                {
+                    "department": "J",
+                    "grade": "03"
+                },
+                {
+                    "department": "C",
+                    "grade": "03"
+                }
+            ]
+        },
+        {
+            "name":"国語総合Ⅴ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "03"
+                },
+                {
+                    "department": "E",
+                    "grade": "03"
+                },
+                {
+                    "department": "D",
+                    "grade": "03"
+                },
+                {
+                    "department": "J",
+                    "grade": "03"
+                },
+                {
+                    "department": "C",
+                    "grade": "03"
+                }
+            ]
+        },
+        {
+            "name":"科学技術から見る歴史Ⅰ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "03"
+                },
+                {
+                    "department": "E",
+                    "grade": "03"
+                },
+                {
+                    "department": "D",
+                    "grade": "03"
+                },
+                {
+                    "department": "J",
+                    "grade": "03"
+                },
+                {
+                    "department": "C",
+                    "grade": "03"
+                }
+            ]
+        },
+        {
+            "name":"科学技術から見る歴史Ⅱ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "03"
+                },
+                {
+                    "department": "E",
+                    "grade": "03"
+                },
+                {
+                    "department": "D",
+                    "grade": "03"
+                },
+                {
+                    "department": "J",
+                    "grade": "03"
+                },
+                {
+                    "department": "C",
+                    "grade": "03"
+                }
+            ]
+        },
+        {
+            "name":"体育Ⅲ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "03"
+                },
+                {
+                    "department": "E",
+                    "grade": "03"
+                },
+                {
+                    "department": "D",
+                    "grade": "03"
+                },
+                {
+                    "department": "J",
+                    "grade": "03"
+                },
+                {
+                    "department": "C",
+                    "grade": "03"
+                }
+            ]
+        },
+        {
+            "name":"線形代数Ⅲ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "03"
+                },
+                {
+                    "department": "E",
+                    "grade": "03"
+                },
+                {
+                    "department": "D",
+                    "grade": "03"
+                },
+                {
+                    "department": "J",
+                    "grade": "03"
+                },
+                {
+                    "department": "C",
+                    "grade": "03"
+                }
+            ]
+        },
+        {
+            "name":"線形代数Ⅳ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "03"
+                },
+                {
+                    "department": "E",
+                    "grade": "03"
+                },
+                {
+                    "department": "D",
+                    "grade": "03"
+                },
+                {
+                    "department": "J",
+                    "grade": "03"
+                },
+                {
+                    "department": "C",
+                    "grade": "03"
+                }
+            ]
+        },
+        {
+            "name":"確率統計",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "03"
+                },
+                {
+                    "department": "E",
+                    "grade": "03"
+                },
+                {
+                    "department": "D",
+                    "grade": "03"
+                },
+                {
+                    "department": "J",
+                    "grade": "03"
+                },
+                {
+                    "department": "C",
+                    "grade": "03"
+                }
+            ]
+        },
+        {
+            "name":"解析Ⅰ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "03"
+                },
+                {
+                    "department": "E",
+                    "grade": "03"
+                },
+                {
+                    "department": "D",
+                    "grade": "03"
+                },
+                {
+                    "department": "J",
+                    "grade": "03"
+                },
+                {
+                    "department": "C",
+                    "grade": "03"
+                }
+            ]
+        },
+        {
+            "name":"解析Ⅱ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "03"
+                },
+                {
+                    "department": "E",
+                    "grade": "03"
+                },
+                {
+                    "department": "D",
+                    "grade": "03"
+                },
+                {
+                    "department": "J",
+                    "grade": "03"
+                },
+                {
+                    "department": "C",
+                    "grade": "03"
+                }
+            ]
+        },
+        {
+            "name":"物理Ⅴ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "03"
+                },
+                {
+                    "department": "E",
+                    "grade": "03"
+                },
+                {
+                    "department": "D",
+                    "grade": "03"
+                },
+                {
+                    "department": "J",
+                    "grade": "03"
+                },
+                {
+                    "department": "C",
+                    "grade": "03"
+                }
+            ]
+        },
+        {
+            "name":"物理Ⅵ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "03"
+                },
+                {
+                    "department": "E",
+                    "grade": "03"
+                },
+                {
+                    "department": "D",
+                    "grade": "03"
+                },
+                {
+                    "department": "J",
+                    "grade": "03"
+                },
+                {
+                    "department": "C",
+                    "grade": "03"
+                }
+            ]
+        },
+        {
+            "name":"化学Ⅴ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "03"
+                },
+                {
+                    "department": "E",
+                    "grade": "03"
+                },
+                {
+                    "department": "D",
+                    "grade": "03"
+                },
+                {
+                    "department": "J",
+                    "grade": "03"
+                },
+                {
+                    "department": "C",
+                    "grade": "03"
+                }
+            ]
+        },
+        {
+            "name":"化学Ⅵ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "03"
+                },
+                {
+                    "department": "E",
+                    "grade": "03"
+                },
+                {
+                    "department": "D",
+                    "grade": "03"
+                },
+                {
+                    "department": "J",
+                    "grade": "03"
+                },
+                {
+                    "department": "C",
+                    "grade": "03"
+                }
+            ]
+        },
+        {
+            "name":"【留学生】日本語",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "03"
+                },
+                {
+                    "department": "E",
+                    "grade": "03"
+                },
+                {
+                    "department": "D",
+                    "grade": "03"
+                },
+                {
+                    "department": "J",
+                    "grade": "03"
+                },
+                {
+                    "department": "C",
+                    "grade": "03"
+                }
+            ]
+        },
+        {
+            "name":"異文化理解",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "03"
+                },
+                {
+                    "department": "E",
+                    "grade": "03"
+                },
+                {
+                    "department": "D",
+                    "grade": "03"
+                },
+                {
+                    "department": "J",
+                    "grade": "03"
+                },
+                {
+                    "department": "C",
+                    "grade": "03"
+                }
+            ]
+        },
+        {
+            "name":"解析学特別講義",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "03"
+                },
+                {
+                    "department": "E",
+                    "grade": "03"
+                },
+                {
+                    "department": "D",
+                    "grade": "03"
+                },
+                {
+                    "department": "J",
+                    "grade": "03"
+                },
+                {
+                    "department": "C",
+                    "grade": "03"
+                }
+            ]
+        },
+        {
+            "name":"TOEIC EnglishⅠ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "04"
+                },
+                {
+                    "department": "E",
+                    "grade": "04"
+                },
+                {
+                    "department": "D",
+                    "grade": "04"
+                },
+                {
+                    "department": "J",
+                    "grade": "04"
+                },
+                {
+                    "department": "C",
+                    "grade": "04"
+                }
+            ]
+        },
+        {
+            "name":"TOEIC EnglishⅡ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "04"
+                },
+                {
+                    "department": "E",
+                    "grade": "04"
+                },
+                {
+                    "department": "D",
+                    "grade": "04"
+                },
+                {
+                    "department": "J",
+                    "grade": "04"
+                },
+                {
+                    "department": "C",
+                    "grade": "04"
+                }
+            ]
+        },
+        {
+            "name":"文章表現法Ⅱ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "04"
+                },
+                {
+                    "department": "E",
+                    "grade": "04"
+                },
+                {
+                    "department": "D",
+                    "grade": "04"
+                },
+                {
+                    "department": "J",
+                    "grade": "04"
+                },
+                {
+                    "department": "C",
+                    "grade": "04"
+                }
+            ]
+        },
+        {
+            "name":"技術者のための哲学・倫理",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "04"
+                },
+                {
+                    "department": "E",
+                    "grade": "04"
+                },
+                {
+                    "department": "D",
+                    "grade": "04"
+                },
+                {
+                    "department": "J",
+                    "grade": "04"
+                },
+                {
+                    "department": "C",
+                    "grade": "04"
+                }
+            ]
+        },
+        {
+            "name":"体育Ⅳ",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "04"
+                },
+                {
+                    "department": "E",
+                    "grade": "04"
+                },
+                {
+                    "department": "D",
+                    "grade": "04"
+                },
+                {
+                    "department": "J",
+                    "grade": "04"
+                },
+                {
+                    "department": "C",
+                    "grade": "04"
+                }
+            ]
+        },
+        {
+            "name":"微分方程式",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "04"
+                },
+                {
+                    "department": "E",
+                    "grade": "04"
+                },
+                {
+                    "department": "D",
+                    "grade": "04"
+                },
+                {
+                    "department": "J",
+                    "grade": "04"
+                },
+                {
+                    "department": "C",
+                    "grade": "04"
+                }
+            ]
+        },
+        {
+            "name":"応用数学",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "04"
+                },
+                {
+                    "department": "E",
+                    "grade": "04"
+                },
+                {
+                    "department": "D",
+                    "grade": "04"
+                },
+                {
+                    "department": "J",
+                    "grade": "04"
+                },
+                {
+                    "department": "C",
+                    "grade": "04"
+                }
+            ]
+        },
+        {
+            "name":"地球・環境・省エネルギー",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "04"
+                },
+                {
+                    "department": "E",
+                    "grade": "04"
+                },
+                {
+                    "department": "D",
+                    "grade": "04"
+                },
+                {
+                    "department": "J",
+                    "grade": "04"
+                },
+                {
+                    "department": "C",
+                    "grade": "04"
+                }
+            ]
+        },
+        {
+            "name":"【教養選択Ⅰ】生活の中の法律",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "04"
+                },
+                {
+                    "department": "E",
+                    "grade": "04"
+                },
+                {
+                    "department": "D",
+                    "grade": "04"
+                },
+                {
+                    "department": "J",
+                    "grade": "04"
+                },
+                {
+                    "department": "C",
+                    "grade": "04"
+                }
+            ]
+        },
+        {
+            "name":"【教養選択Ⅰ】心理学入門",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "04"
+                },
+                {
+                    "department": "E",
+                    "grade": "04"
+                },
+                {
+                    "department": "D",
+                    "grade": "04"
+                },
+                {
+                    "department": "J",
+                    "grade": "04"
+                },
+                {
+                    "department": "C",
+                    "grade": "04"
+                }
+            ]
+        },
+        {
+            "name":"【教養選択Ⅰ】経済学入門",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "04"
+                },
+                {
+                    "department": "E",
+                    "grade": "04"
+                },
+                {
+                    "department": "D",
+                    "grade": "04"
+                },
+                {
+                    "department": "J",
+                    "grade": "04"
+                },
+                {
+                    "department": "C",
+                    "grade": "04"
+                }
+            ]
+        },
+        {
+            "name":"【教養選択Ⅰ】宇宙物理学入門",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "04"
+                },
+                {
+                    "department": "E",
+                    "grade": "04"
+                },
+                {
+                    "department": "D",
+                    "grade": "04"
+                },
+                {
+                    "department": "J",
+                    "grade": "04"
+                },
+                {
+                    "department": "C",
+                    "grade": "04"
+                }
+            ]
+        },
+        {
+            "name":"【教養選択Ⅰ】現代物理学入門",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "04"
+                },
+                {
+                    "department": "E",
+                    "grade": "04"
+                },
+                {
+                    "department": "D",
+                    "grade": "04"
+                },
+                {
+                    "department": "J",
+                    "grade": "04"
+                },
+                {
+                    "department": "C",
+                    "grade": "04"
+                }
+            ]
+        },
+        {
+            "name":"数学総合演習（基礎）",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "04"
+                },
+                {
+                    "department": "E",
+                    "grade": "04"
+                },
+                {
+                    "department": "D",
+                    "grade": "04"
+                },
+                {
+                    "department": "J",
+                    "grade": "04"
+                },
+                {
+                    "department": "C",
+                    "grade": "04"
+                }
+            ]
+        },
+        {
+            "name":"数学総合演習（発展）",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "04"
+                },
+                {
+                    "department": "E",
+                    "grade": "04"
+                },
+                {
+                    "department": "D",
+                    "grade": "04"
+                },
+                {
+                    "department": "J",
+                    "grade": "04"
+                },
+                {
+                    "department": "C",
+                    "grade": "04"
+                }
+            ]
+        },
+        {
+            "name":"【留学生】日本語",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "04"
+                },
+                {
+                    "department": "E",
+                    "grade": "04"
+                },
+                {
+                    "department": "D",
+                    "grade": "04"
+                },
+                {
+                    "department": "J",
+                    "grade": "04"
+                },
+                {
+                    "department": "C",
+                    "grade": "04"
+                }
+            ]
+        },
+        {
+            "name":"中国語",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "04"
+                },
+                {
+                    "department": "E",
+                    "grade": "04"
+                },
+                {
+                    "department": "D",
+                    "grade": "04"
+                },
+                {
+                    "department": "J",
+                    "grade": "04"
+                },
+                {
+                    "department": "C",
+                    "grade": "04"
+                }
+            ]
+        },
+        {
+            "name":"ライフサイエンス・バイオテクノロジー",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "05"
+                },
+                {
+                    "department": "E",
+                    "grade": "05"
+                },
+                {
+                    "department": "D",
+                    "grade": "05"
+                },
+                {
+                    "department": "J",
+                    "grade": "05"
+                },
+                {
+                    "department": "C",
+                    "grade": "05"
+                }
+            ]
+        },
+        {
+            "name":"【教養選択Ⅱ】日本文化論",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "05"
+                },
+                {
+                    "department": "E",
+                    "grade": "05"
+                },
+                {
+                    "department": "D",
+                    "grade": "05"
+                },
+                {
+                    "department": "J",
+                    "grade": "05"
+                },
+                {
+                    "department": "C",
+                    "grade": "05"
+                }
+            ]
+        },
+        {
+            "name":"【教養選択Ⅱ】健康科学の理論と実践",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "05"
+                },
+                {
+                    "department": "E",
+                    "grade": "05"
+                },
+                {
+                    "department": "D",
+                    "grade": "05"
+                },
+                {
+                    "department": "J",
+                    "grade": "05"
+                },
+                {
+                    "department": "C",
+                    "grade": "05"
+                }
+            ]
+        },
+        {
+            "name":"【教養選択Ⅱ】金融リテラシー",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "05"
+                },
+                {
+                    "department": "E",
+                    "grade": "05"
+                },
+                {
+                    "department": "D",
+                    "grade": "05"
+                },
+                {
+                    "department": "J",
+                    "grade": "05"
+                },
+                {
+                    "department": "C",
+                    "grade": "05"
+                }
+            ]
+        },
+        {
+            "name":"【教養選択Ⅱ】哲学入門",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "05"
+                },
+                {
+                    "department": "E",
+                    "grade": "05"
+                },
+                {
+                    "department": "D",
+                    "grade": "05"
+                },
+                {
+                    "department": "J",
+                    "grade": "05"
+                },
+                {
+                    "department": "C",
+                    "grade": "05"
+                }
+            ]
+        },
+        {
+            "name":"Comprehensive English（Ⅰ）",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "05"
+                },
+                {
+                    "department": "E",
+                    "grade": "05"
+                },
+                {
+                    "department": "D",
+                    "grade": "05"
+                },
+                {
+                    "department": "J",
+                    "grade": "05"
+                },
+                {
+                    "department": "C",
+                    "grade": "05"
+                }
+            ]
+        },
+        {
+            "name":"Comprehensive English（Ⅱ）",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "05"
+                },
+                {
+                    "department": "E",
+                    "grade": "05"
+                },
+                {
+                    "department": "D",
+                    "grade": "05"
+                },
+                {
+                    "department": "J",
+                    "grade": "05"
+                },
+                {
+                    "department": "C",
+                    "grade": "05"
+                }
+            ]
+        },
+        {
+            "name":"中国語",
+            "category": "一般",
+            "offerings":[
+                {
+                    "department": "M",
+                    "grade": "05"
+                },
+                {
+                    "department": "E",
+                    "grade": "05"
+                },
+                {
+                    "department": "D",
+                    "grade": "05"
+                },
+                {
+                    "department": "J",
+                    "grade": "05"
+                },
+                {
+                    "department": "C",
+                    "grade": "05"
+                }
+            ]
         }
+        
     ]
 }

@@ -1,13 +1,18 @@
 const form = document.querySelector(".syllabussearch");
-const departmentSlect = document.getElementById("department");
+const departmentSelect = document.getElementById("department");
 const gradeSelect = document.getElementById("grade");
 const resultArea = document.getElementById("syllabus");
 
 form.addEventListener("submit", async(event) => {
     event.preventDefault();
 
-    const department = departmentSlect.value;
+    const department = departmentSelect.value;
     const grade = gradeSelect.value;
+
+    if (!department && !grade) {
+        resultArea.textContent = "学科または学年を選択してください。";
+        return;
+    }
 
     resultArea.textContent = "検索中...";
 
@@ -17,12 +22,12 @@ form.addEventListener("submit", async(event) => {
             throw new Error("ネットワークエラー");
         }
         const data = await response.json();
-        const subjects = data.subjects.filter((subjects) =>
-            Array.isArray(subjects.offerings) &&
-            subjects.offerings.some(
-                (offering) => 
-                    offering.department === department &&
-                    offering.grade === grade
+        const subjects = data.subjects.filter((subject) =>
+            Array.isArray(subject.offerings) &&
+            subject.offerings.some(
+                (offering) =>
+                    (!department || offering.department === department) &&
+                    (!grade || offering.grade === grade)
             )
         );
         resultArea.replaceChildren();
