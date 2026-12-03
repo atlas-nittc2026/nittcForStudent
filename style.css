@@ -41,10 +41,12 @@ nav li a.current {
 select {
   padding: 5px;
   font-size: 20px;
-  background-color: #64a5d0;
-  color: #fff;
+  border: 2px solid #64a5d0;
   border-radius: 10px;
   margin: 5px;
+}
+select:invalid {
+  color: #696969;
 }
 input[type="submit"] {
   padding: 5px 10px;
@@ -52,6 +54,15 @@ input[type="submit"] {
   background-color: #3276a4;
   color: #fff;
   border-radius: 10px;
+}
+input[type="text"]:invalid {
+  color: #696969;
+}
+input[type="text"] {
+  padding: 5px;
+  font-size: 20px;
+  border-radius: 10px;
+  border: 2px solid #64a5d0;
 }
 
 .array{

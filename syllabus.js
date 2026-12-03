@@ -42,9 +42,12 @@ form.addEventListener("submit", async(event) => {
         const thead = document.createElement("thead");
         const headerRow = document.createElement("tr");
         const headerCell = document.createElement("th");
+        const headerCell2 = document.createElement("th");
 
         headerCell.textContent = "科目名";
+        headerCell2.textContent = "科目区分";
         headerRow.appendChild(headerCell);
+        headerRow.appendChild(headerCell2);
         thead.appendChild(headerRow);
 
         const tbody = document.createElement("tbody");
@@ -52,9 +55,12 @@ form.addEventListener("submit", async(event) => {
         for (const subject of subjects) {
             const row = document.createElement("tr");
             const cell = document.createElement("td");
+            const cell2 = document.createElement("td");
 
             cell.textContent = subject.name;
+            cell2.textContent = subject.category;
             row.appendChild(cell);
+            row.appendChild(cell2);
             tbody.appendChild(row);
         }
 
