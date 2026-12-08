@@ -574,7 +574,7 @@
         },
         {
             "name":"ものづくり基礎工学",
-            "category": "一般",
+            "category": "専門",
             "offerings":[
                 {
                     "department": "M",
@@ -600,7 +600,7 @@
         },
         {
             "name":"情報基礎",
-            "category": "一般",
+            "category": "専門",
             "offerings":[
                 {
                     "department": "M",

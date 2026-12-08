@@ -9,11 +9,6 @@ form.addEventListener("submit", async(event) => {
     const department = departmentSelect.value;
     const grade = gradeSelect.value;
 
-    if (!department && !grade) {
-        resultArea.textContent = "学科または学年を選択してください。";
-        return;
-    }
-
     resultArea.textContent = "検索中...";
 
     try {

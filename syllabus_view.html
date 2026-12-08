@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <title>NITTC for Student</title>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap');
+    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="style.css">
+  </head>
+  <body>
+    
+    <nav>
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="handbook.html">学生便覧</a></li>
+        <li><a href="syllabus.html" class="current">シラバス</a></li>
+        <li><a href="timetable.html">時間割</a></li>
+        <li><a href="traffic.html">運行情報</a></li>
+      </ul>
+    </nav>
+    <h1 id="subjectName"></h1>
+    <table class="array" id="basicInfo">
+        <th>科目基礎情報</th><th></th>
+        <tr>
+            <td width="150">開講年度</td>
+            <td id="academicYear"></td>
+        </tr>
+        <tr>
+            <td>科目区分</td>
+            <td id="subjectCategory"></td>
+        </tr>
+        <tr>
+            <td>授業形態</td>
+            <td id="subjectForm"></td>
+        </tr>
+        <tr>
+            <td>単位の種別と単位数</td>
+            <td id="credit"></td>
+        </tr>
+        <tr>
+            <td>開設学科</td>
+            <td id="department"></td>
+        </tr>
+        <tr>
+            <td>対象学年</td>
+            <td id="grade"></td>
+        </tr>
+        <tr>
+            <td>開設期</td>
+            <td id="semester"></td>
+        </tr>
+        <tr>
+            <td>週時間数</td>
+            <td id="instructorHours"></td>
+        </tr>
+        <tr>
+            <td>教科書・教材</td>
+            <td id="textbook"></td>
+        </tr>
+        <tr>
+            <td>担当教員</td>
+            <td id="instructor"></td>
+        </tr>
+    </table>
+    <table class="array" id="basicInfo">
+        <th>到達目標</th><th></th>
+        <tr>
+            <td id="goal"></td>
+        </tr>
+    </table>
+    <script src="syllabus_view.js"></script>
+</body>
+</html>
